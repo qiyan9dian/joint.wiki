@@ -22,7 +22,10 @@ Welcome to the joint wiki!
                     {
                         DetailView view = MAPPER.readValue(jp, DetailView.class);
                         /*
-                         * BeanPredicate mdvPredicate = new BeanPredicate("name", new EqualPredicate(view.getName())); // 在所有有权限的元数据属性视图中（根据名称）没有找到这个元数据属性视图 if (CollectionUtils.find(authMDVs, mdvPredicate) == null) { // 校验前台传入的属性视图是否都存在，如果有某个不存在，说明元数据明细视图发生变化，提示用户刷新主题树 throw new QueryException(QueryException.ERROR_CODE_DETAIL_VIEW_PARSE, "schema: " +
+                         * BeanPredicate mdvPredicate = new BeanPredicate("name", new EqualPredicate(view.getName())); 
+// 在所有有权限的元数据属性视图中（根据名称）没有找到这个元数据属性视图 
+                           if (CollectionUtils.find(authMDVs, mdvPredicate) == null) { 
+// 校验前台传入的属性视图是否都存在，如果有某个不存在，说明元数据明细视图发生变化，提示用户刷新主题树 throw new QueryException(QueryException.ERROR_CODE_DETAIL_VIEW_PARSE, "schema: " +
                          * schema.getName(), view.getName()); }
                          */
                         notSyncMDVNames.add(view.getName());
